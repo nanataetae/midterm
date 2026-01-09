@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UDON - My Favourite Food</title>
+    <link href="css/styles.css" rel="stylesheet" />
+    <script
+      src="https://kit.fontawesome.com/b06c271b35.js"
+      crossorigin="anonymous"
+    ></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Google Material Icons (used for decorative + icon on recipe CTA) -->
+    <link
+      href="https://fonts.googleapis.com/icon?family=Material+Icons"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <!-- hamburger toggle (shown on small screens) -->
+      <button
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="main-nav"
+        aria-label="Toggle navigation"
+      >
+        <span class="hamburger" aria-hidden="true"></span>
+      </button>
+
+      <nav class="top-nav" id="main-nav">
+        <ul class="nav-list">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#bowls">Bowls</a></li>
+          <li><a href="#why-love">WHY I LOVE</a></li>
+          <li><a href="#history">HISTORY</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <div class="container">
+      <section class="hero" id="home">
+        <h1>UDON</h1>
+        <h2>My Favourite Food</h2>
+        <p class="intro-front fwMedium">
+          Simple, warm, and comforting. It's perfect for any time of day.<br />
+          Here, I share why udon means so much to me and how I enjoy it at home.
+        </p>
+        <img
+          src="images/hero.jpg"
+          alt="Hands holding udon bowl"
+          class="hero-img"
+        />
+        <div class="intro-about">
+          <p>
+            Udon is a traditional Japanese noodle made from wheat flour, water,
+            and salt. It is known for its thick shape and soft, chewy
+            texture.<br />
+            Udon is commonly served in a simple broth, but it can also be
+            enjoyed cold with dipping sauce or various toppings. Because of its
+            mild flavour and versatility, udon is enjoyed by people of all ages
+            in Japan.
+          </p>
+        </div>
+      </section>
+
+      <h3 class="section-title" id="bowls">My Favourite Bowls</h3>
+      <div class="bowls-grid">
+        <div class="bowl-card">
+          <a href="page2.html">
+            <img src="images/bc01.jpg" alt="Kamatama Udon" />
+            <span class="recipe-cta" aria-hidden="true"
+              ><span class="label">RECIPE</span
+              ><span class="material-icons">add</span></span
+            >
+            <h5>Kamatama Udon with Chicken & Chikuwa Tempura</h5>
+            <p>
+              Hot udon noodles tossed with a raw egg and soy sauce, topped with
+              crispy chicken and fish cake tempura.
+            </p>
+          </a>
+        </div>
+        <div class="bowl-card">
+          <a href="#">
+            <img src="images/bc02.jpg" alt="Duck Udon" />
+            <span class="recipe-cta" aria-hidden="true"
+              ><span class="label">RECIPE</span
+              ><span class="material-icons">add</span></span
+            >
+            <h5>Duck and Roasted Leek Udon</h5>
+            <p>
+              Savory dashi soup featuring tender slices of duck breast and
+              aromatic charred Japanese leeks.
+            </p>
+          </a>
+        </div>
+        <div class="bowl-card">
+          <a href="#">
+            <img src="images/bc03.jpg" alt="Beef Udon" />
+            <span class="recipe-cta" aria-hidden="true"
+              ><span class="label">RECIPE</span
+              ><span class="material-icons">add</span></span
+            >
+            <h5>Beef Udon</h5>
+            <p>
+              A comforting bowl of udon in a dashi broth, topped with thinly
+              sliced beef simmered in a sweet-soy glaze.
+            </p>
+          </a>
+        </div>
+        <div class="bowl-card">
+          <a href="#">
+            <img src="images/bc04.jpg" alt="Curry Udon" />
+            <span class="recipe-cta" aria-hidden="true"
+              ><span class="label">RECIPE</span
+              ><span class="material-icons">add</span></span
+            >
+            <h5>Curry Udon</h5>
+            <p>
+              Thick udon noodles served in a rich, flavored Japanese
+              curry-infused broth.
+            </p>
+          </a>
+        </div>
+      </div>
+
+      <h3 class="section-title" id="why-love">Why I Love Udon</h3>
+      <div class="why-love">
+        <div class="first-column">
+          <div class="imgWrap">
+            <img src="images/wl01.png" alt="Pouring dashi" />
+          </div>
+          <div class="why-love-content">
+            <h4>Udon is always a good idea</h4>
+            <p class="text-content">
+              I love udon for its soft yet chewy texture.<br />
+              In winter, a warm bowl of udon makes me feel relaxed and
+              comforted. In summer, I enjoy cold, light udon with refreshing
+              dipping sauces. It's truly perfect all year round.<br />
+              Udon is also very easy to tailor with different toppings and can
+              be a meal anytime.
+            </p>
+          </div>
+        </div>
+        <div class="second-column">
+          <div class="imgWrap">
+            <img src="images/wl02.png" alt="Chikuma tempura is fried" />
+          </div>
+          <div class="imgWrap">
+            <img src="images/wl03.jpg" alt="Making udon noodle" />
+          </div>
+        </div>
+      </div>
+
+      <h3 class="section-title" id="history">History of Udon</h3>
+      <div class="history-timeline">
+        <div class="history-item">
+          <div class="history-year">
+            <span>800s</span><small>(9th century, Nara period)</small>
+          </div>
+          <div class="timeline-dot"></div>
+          <div class="history-desc">
+            Udon is believed to have been introduced to Japan from China during
+            the early Heian period. It started as a simple wheat noodle enjoyed
+            mainly by the aristocracy.
+          </div>
+        </div>
+        <div class="history-item">
+          <div class="history-year">
+            <span>1100s</span><small>(12th century, Heian period)</small>
+          </div>
+          <div class="timeline-dot"></div>
+          <div class="history-desc">
+            Udon gained popularity beyond the noble courts and started spreading
+            among common people. Regional variations in recipes and preparation
+            began to emerge.
+          </div>
+        </div>
+        <div class="history-item">
+          <div class="history-year">
+            <span>1600s</span><small>(17th century, Edo period)</small>
+          </div>
+          <div class="timeline-dot"></div>
+          <div class="history-desc">
+            In the Edo period, udon regional styles such as Sanuki udon from
+            Kagawa Prefecture developed distinctive thick and chewy noodles.
+            Udon became widely available as a common and affordable food.
+          </div>
+        </div>
+        <div class="history-item">
+          <div class="history-year"><span>Present day</span></div>
+          <div class="timeline-dot"></div>
+          <div class="history-desc">
+            Udon remains one of Japan’s most beloved comfort foods, enjoyed
+            year-round with countless regional variations and modern twists,
+            from hot broths to cold dishes.
+          </div>
+        </div>
+      </div>
+
+      <footer>&copy; 2025 Nana Takei. All rights reserved.</footer>
+    </div>
+
+    <!-- Small JS to toggle nav on mobile/tablet -->
+    <script>
+      (function () {
+        var btn = document.querySelector(".nav-toggle");
+        var nav = document.querySelector(".top-nav");
+        if (!btn || !nav) return;
+        btn.addEventListener("click", function () {
+          var isOpen = btn.getAttribute("aria-expanded") === "true";
+          btn.setAttribute("aria-expanded", String(!isOpen));
+          nav.classList.toggle("open");
+          document.body.classList.toggle("nav-open");
+        });
+        // close on resize to larger screens
+        window.addEventListener("resize", function () {
+          if (window.innerWidth > 760) {
+            nav.classList.remove("open");
+            btn.setAttribute("aria-expanded", "false");
+            document.body.classList.remove("nav-open");
+          }
+        });
+      })();
+    </script>
+  </body>
+</html>

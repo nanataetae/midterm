@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kamatama Udon Recipe</title>
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="stylesheet" href="css/page2.css" />
+
+    <meta
+      name="description"
+      content="Simple Kamatama Udon recipe with chicken and chikuwa tempura. Ingredients, steps, and tips for a delicious bowl."
+    />
+    <link href="css/styles.css" rel="stylesheet" />
+    <link href="css/recipe.css" rel="stylesheet" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- <header>
+      <nav class="top-nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#bowls">Bowls</a></li>
+          <li><a href="index.html#why-love">WHY I LOVE</a></li>
+          <li><a href="index.html#history">HISTORY</a></li>
+        </ul>
+      </nav>
+    </header> -->
+    <header>
+      <!-- hamburger toggle (shown on small screens) -->
+      <button
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="main-nav"
+        aria-label="Toggle navigation"
+      >
+        <span class="hamburger" aria-hidden="true"></span>
+      </button>
+
+      <nav class="top-nav" id="main-nav">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#bowls">Bowls</a></li>
+          <li><a href="index.html#why-love">WHY I LOVE</a></li>
+          <li><a href="index.html#history">HISTORY</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="container">
+      <div class="action-icons">
+        <!-- <i class="fa-brands fa-facebook"></i> -->
+        <a href="#" class="icon">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+          >
+            <path d="M20 8H15V10H18V21H6V10H9V8H4V23H20V8Z" fill="#D42300" />
+            <path d="M11 16H13V5H16L12 1L8 5H11V16Z" fill="#D42300" />
+          </svg>
+        </a>
+        <a href="#" class="icon">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+          >
+            <path
+              d="M19 3H5V21L12 18L19 21V3ZM17 18L12 15.82L7 18V5H17V18Z"
+              fill="#D42300"
+            />
+          </svg>
+        </a>
+        <!-- <span class="icon"></span>
+        <span class="icon"></span> -->
+      </div>
+
+      <div class="recipe-header">
+        <h1>KAMATAMA UDON<br />WITH CHICKEN & CHIKUWA TEMPURA</h1>
+      </div>
+
+      <section class="hero-section">
+        <div class="video-container">
+          <!-- <iframe
+            src="https://www.youtube.com/embed/o3nOCOFQH2U?rel=0&autoplay=0&mute=1"
+            title="YouTube video player"
+            frameborder="0"
+            allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen
+          >
+          </iframe> -->
+          <iframe
+            id="ytplayer"
+            type="text/html"
+            width="720"
+            height="405"
+            src="https://www.youtube.com/embed/o3nOCOFQH2U?color=white"
+            frameborder="0"
+            allowfullscreen
+          ></iframe>
+        </div>
+      </section>
+
+      <section class="recipe-meta">
+        <div class="meta-item">
+          <span class="label">Prep</span>
+          <span class="value fwBold">15 min</span>
+        </div>
+        <div class="meta-item">
+          <span class="label">Cook</span>
+          <span class="value fwBold">15 min</span>
+        </div>
+        <div class="meta-item">
+          <span class="label">Total</span>
+          <span class="value fwBold">30 min</span>
+        </div>
+      </section>
+
+      <div class="recipe-content">
+        <section class="ingredients">
+          <h2>INGREDIENTS</h2>
+
+          <div class="ingredient-controls">
+            <button
+              type="button"
+              id="clear-ingredients"
+              class="clear-btn"
+              aria-label="Clear all ingredients"
+            >
+              Clear all
+            </button>
+            <div
+              id="ingredient-counter"
+              class="ingredient-counter"
+              aria-hidden="true"
+            >
+              0/0
+            </div>
+          </div>
+
+          <ul class="ingredient-list">
+            <li>
+              <input type="checkbox" class="ing-check" id="ing-1" />
+              <label for="ing-1" class="ingredient-row">
+                <span class="name">Frozen udon noodles</span>
+                <span class="dots" aria-hidden="true"></span>
+                <span class="amount">1 serving</span>
+              </label>
+            </li>
+            <li>
+              <input type="checkbox" class="ing-check" id="ing-2" />
+              <label for="ing-2" class="ingredient-row">
+                <span class="name">Egg</span>
+                <span class="dots" aria-hidden="true"></span>
+                <span class="amount">1</span>
+              </label>
+            </li>
+            <li>
+              <input type="checkbox" class="ing-check" id="ing-3" />
+              <label for="ing-3" class="ingredient-row">
+                <span class="name">Chicken tempura</span>
+                <span class="dots" aria-hidden="true"></span>
+                <span class="amount">2-3 pieces</span>
+              </label>
+            </li>
+            <li>
+              <input type="checkbox" class="ing-check" id="ing-4" />
+              <label for="ing-4" class="ingredient-row">
+                <span class="name">Chikuwa tempura (fish cake tempura)</span>
+                <span class="dots" aria-hidden="true"></span>
+                <span class="amount">1 piece</span>
+              </label>
+            </li>
+            <li>
+              <input type="checkbox" class="ing-check" id="ing-5" />
+              <label for="ing-5" class="ingredient-row">
+                <span class="name">Soy sauce</span>
+                <span class="dots" aria-hidden="true"></span>
+                <span class="amount">1 tsp to 1 tbsp</span>
+              </label>
+            </li>
+            <li>
+              <input type="checkbox" class="ing-check" id="ing-6" />
+              <label for="ing-6" class="ingredient-row">
+                <span class="name">Chopped green onions</span>
+                <span class="dots" aria-hidden="true"></span>
+                <span class="amount">to taste</span>
+              </label>
+            </li>
+            <li>
+              <input type="checkbox" class="ing-check" id="ing-7" />
+              <label for="ing-7" class="ingredient-row">
+                <span class="name">Bonito flakes (optional)</span>
+                <span class="dots" aria-hidden="true"></span>
+                <span class="amount">to taste</span>
+              </label>
+            </li>
+          </ul>
+        </section>
+
+        <section class="instructions">
+          <h2>INSTRUCTIONS</h2>
+          <ol class="instruction-list">
+            <li>
+              <strong>Cook or heat the udon noodles</strong>
+              <p>
+                Boil according to package or microwave until hot. Drain well so
+                the egg sticks nicely.
+              </p>
+            </li>
+            <li>
+              <strong>Heat the chicken and chikuwa tempura</strong>
+              <p>Reheat in toaster oven, microwave, or fry briefly to warm.</p>
+            </li>
+            <li>
+              <strong>Place noodles in a bowl and crack the egg on top</strong>
+              <p>Center the egg for a nice presentation.</p>
+            </li>
+            <li>
+              <strong>Drizzle soy sauce over the noodles and egg</strong>
+              <p>Adjust amount to taste, start with less.</p>
+            </li>
+            <li>
+              <strong
+                >Add tempura on top, sprinkle green onions and bonito flakes if
+                using</strong
+              >
+              <p>Serve immediately and enjoy!</p>
+            </li>
+          </ol>
+        </section>
+      </div>
+
+      <footer>&copy; 2025 Nana Takei. All rights reserved.</footer>
+    </main>
+
+    <!-- Small JS to toggle nav on mobile/tablet -->
+    <script>
+      (function () {
+        var btn = document.querySelector(".nav-toggle");
+        var nav = document.querySelector(".top-nav");
+        if (!btn || !nav) return;
+        btn.addEventListener("click", function () {
+          var isOpen = btn.getAttribute("aria-expanded") === "true";
+          btn.setAttribute("aria-expanded", String(!isOpen));
+          nav.classList.toggle("open");
+          document.body.classList.toggle("nav-open");
+        });
+        // close on resize to larger screens
+        window.addEventListener("resize", function () {
+          if (window.innerWidth > 760) {
+            nav.classList.remove("open");
+            btn.setAttribute("aria-expanded", "false");
+            document.body.classList.remove("nav-open");
+          }
+        });
+      })();
+    </script>
+    <script>
+      (function () {
+        var storageKey = "ingredientsChecked_v1";
+        function save(state) {
+          try {
+            localStorage.setItem(storageKey, JSON.stringify(state));
+          } catch (e) {}
+        }
+        function load() {
+          try {
+            return JSON.parse(localStorage.getItem(storageKey)) || {};
+          } catch (e) {
+            return {};
+          }
+        }
+        var state = load();
+        var checks = Array.prototype.slice.call(
+          document.querySelectorAll(".ingredient-list input.ing-check")
+        );
+        var counterEl = document.getElementById("ingredient-counter");
+
+        function updateCounter() {
+          if (!counterEl) return;
+          var total = checks.length;
+          var done = checks.filter(function (c) {
+            return c.checked;
+          }).length;
+          counterEl.textContent = done + "/" + total;
+        }
+
+        function applyState() {
+          checks.forEach(function (ch) {
+            var id = ch.id;
+            ch.checked = !!state[id];
+            var li = ch.closest("li");
+            if (ch.checked) li.classList.add("done");
+            else li.classList.remove("done");
+          });
+          updateCounter();
+        }
+
+        applyState();
+
+        checks.forEach(function (ch) {
+          var id = ch.id;
+          ch.addEventListener("change", function () {
+            var li = ch.closest("li");
+            if (ch.checked) li.classList.add("done");
+            else li.classList.remove("done");
+            state[id] = ch.checked;
+            save(state);
+            updateCounter();
+          });
+        });
+
+        var clearBtn = document.getElementById("clear-ingredients");
+        if (clearBtn) {
+          clearBtn.addEventListener("click", function () {
+            checks.forEach(function (ch) {
+              ch.checked = false;
+              var li = ch.closest("li");
+              if (li) li.classList.remove("done");
+              state[ch.id] = false;
+            });
+            save(state);
+            updateCounter();
+            // brief focus feedback
+            clearBtn.focus();
+          });
+        }
+
+        // sync across tabs
+        window.addEventListener("storage", function (e) {
+          if (e.key === storageKey) {
+            state = load();
+            applyState();
+            updateCounter();
+          }
+        });
+      })();
+    </script>
+  </body>
+</html>

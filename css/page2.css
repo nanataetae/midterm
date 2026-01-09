@@ -1,0 +1,400 @@
+/* アクションアイコン */
+.action-icons {
+  display: flex;
+  justify-content: right;
+  margin: 0 auto 1rem;
+}
+.action-icons .icon {
+  fill: var(--accent-red, #d1301d);
+  width: 24px;
+  height: 24px;
+  aspect-ratio: 1/1;
+  padding: 8px;
+}
+
+/* Title */
+.recipe-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.recipe-header h1 {
+  font-size: 2.6rem;
+  text-transform: uppercase;
+  font-weight: 700;
+  letter-spacing: normal;
+  line-height: normal;
+}
+
+/* Hero section (YouTube) */
+.hero-section {
+  margin-bottom: 5rem;
+}
+
+.video-container {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background-color: #000;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.video-container iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+/* recipe meta info */
+.recipe-meta {
+  display: flex;
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+.meta-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.meta-item .label {
+}
+
+.meta-item .value {
+  font-size: 1.125rem;
+}
+
+/* 2カラムレイアウト */
+.recipe-content {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 60px;
+  /* padding-top: 20px; */
+}
+
+h2 {
+  /* margin-bottom: 20px; */
+  margin: 0 0 30px;
+  border-bottom: 1px solid #222;
+  padding-bottom: 10px;
+}
+
+/* 材料リスト (ドット線) */
+.ingredient-list {
+  list-style: none;
+  padding: 0;
+}
+
+.ingredient-list li {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.ingredient-list .name {
+  /* allow long names to wrap instead of overflowing */
+  /* flex: 0 1 45%; */
+  min-width: 0; /* allow the name to shrink within the flex row */
+  white-space: normal;
+  overflow-wrap: break-word;
+  word-break: break-word;
+}
+
+.ingredient-list .dots {
+  /* fill remaining space between name and amount reliably */
+  flex: 1 1 0; /* use 0 basis so the dotted line stretches to available gap */
+  min-width: 0; /* let it shrink when space is tight */
+  align-self: center;
+  border-bottom: 2px dotted #000;
+  margin: 0 8px;
+  position: relative;
+  /* top: -4px; */
+}
+
+.ingredient-list .amount {
+  flex: 0 0 auto;
+  white-space: nowrap; /* keep amount on single line */
+  margin-left: 8px;
+}
+
+/* Ingredient checklist styles */
+.ingredient-list li {
+  display: flex;
+  align-items: center;
+}
+.ingredient-list input.ing-check {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 2px solid #111; /* darker for emphasis when unchecked */
+  margin-right: 12px;
+  position: relative;
+  background: transparent;
+  cursor: pointer;
+  transition: background 180ms ease, border-color 180ms ease,
+    transform 160ms ease;
+}
+.ingredient-list input.ing-check:focus {
+  outline: 2px solid rgba(17, 17, 17, 0.12);
+  outline-offset: 2px;
+}
+.ingredient-list input.ing-check::after {
+  /* dot shown when checked */
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: transparent;
+  transition: background 180ms ease, transform 160ms ease;
+}
+/* Muted checked state: lighter background and subtle inner dot */
+.ingredient-list input.ing-check:checked {
+  background: #efefef; /* muted light gray when checked */
+  border-color: #dcdcdc;
+}
+.ingredient-list input.ing-check:checked::after {
+  background: #6b6b6b; /* subtle inner dot */
+  width: 8px;
+  height: 8px;
+  transform: translate(-50%, -50%) scale(1);
+}
+
+.ingredient-row {
+  display: flex;
+  align-items: center;
+  gap: 8px; /* breathing room between name, dots and amount when name wraps */
+  width: 100%;
+  cursor: pointer;
+}
+.ingredient-list li.done .ingredient-row,
+.ingredient-list input.ing-check:checked + .ingredient-row {
+  color: #9b9b9b; /* softer grey for 'done' */
+  opacity: 0.75;
+  text-decoration: line-through;
+  /* subtle background to distinguish completed items */
+  background: rgba(0, 0, 0, 0.02);
+}
+
+.ingredient-list input.ing-check:focus + .ingredient-row {
+  box-shadow: 0 1px 0 rgba(0, 0, 0, 0.05) inset;
+}
+
+/* controls for ingredient list */
+.ingredient-controls {
+  display: flex;
+  justify-content: flex-start; /* left align */
+  margin-bottom: 0.75rem;
+}
+.clear-btn {
+  background: var(--accent-red);
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+  font-size: 0.875rem;
+  box-shadow: 0 2px 6px rgba(209, 48, 29, 0.12);
+  transition: transform 90ms ease, filter 160ms ease, box-shadow 160ms ease;
+}
+.clear-btn:hover {
+  filter: brightness(0.95);
+}
+.clear-btn:active {
+  transform: translateY(1px);
+}
+.clear-btn:focus {
+  outline: none;
+  box-shadow: 0 0 0 4px rgba(209, 48, 29, 0.12);
+}
+.ingredient-counter {
+  margin-left: 12px;
+  color: #333;
+  font-weight: 700;
+  font-size: 0.95rem;
+  display: flex;
+  align-items: center;
+  padding-left: 8px;
+}
+/* 作り方リスト (数字丸) */
+.instruction-list {
+  list-style: none;
+  padding: 0;
+  counter-reset: step-counter;
+}
+
+.instruction-list li {
+  position: relative;
+  padding-left: 50px;
+  margin-bottom: 30px;
+}
+
+.instruction-list li::before {
+  content: counter(step-counter);
+  counter-increment: step-counter;
+  position: absolute;
+  left: 0;
+  top: 0;
+  background-color: var(--accent-red, #d1301d);
+  color: #fff;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 0.95rem;
+}
+
+.instruction-list li strong {
+  display: block;
+  font-size: 1.125rem;
+  margin-bottom: 5px;
+}
+
+.instruction-list li p {
+  margin: 0;
+  color: #333;
+}
+
+/* Responsive: Tablet & Mobile */
+@media (max-width: 760px) {
+  .action-icons {
+    justify-content: flex-start;
+    gap: 12px;
+    margin-bottom: 1rem;
+  }
+
+  .recipe-header h1 {
+    font-size: 1.6rem;
+    line-height: 1.15;
+    letter-spacing: 1px;
+    margin-bottom: 1rem;
+  }
+
+  .video-container {
+    margin-bottom: 1.25rem;
+    border-radius: 4px;
+  }
+
+  .recipe-meta {
+    /* keep meta info on one row even on small screens */
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+    justify-content: left;
+    gap: 2rem;
+  }
+
+  /* slightly reduce ingredient name font-size when space is tight */
+  .ingredient-list .name {
+    font-size: 0.95rem;
+    max-width: 12rem;
+  }
+
+  .recipe-content {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .ingredient-controls {
+    flex-direction: row;
+    gap: 12px;
+    align-items: center;
+  }
+
+  .ingredient-list li {
+    margin-bottom: 10px;
+  }
+
+  .ingredient-list .dots {
+    margin: 0 8px;
+  }
+
+  .ingredient-list input.ing-check {
+    width: 18px;
+    height: 18px;
+    margin-right: 10px;
+  }
+
+  .ingredient-counter {
+    font-size: 0.9rem;
+    margin-left: 8px;
+    padding-left: 6px;
+  }
+
+  .instruction-list li {
+    padding-left: 44px;
+    margin-bottom: 22px;
+  }
+
+  .instruction-list li::before {
+    width: 26px;
+    height: 26px;
+    font-size: 0.9rem;
+  }
+  .ingredient-list .amount {
+    margin-left: 0;
+  }
+}
+
+@media (min-width: 761px) and (max-width: 1079px) {
+  .recipe-header h1 {
+    font-size: 2.2rem;
+    line-height: 1.1;
+  }
+
+  .video-container {
+    margin-bottom: 1.75rem;
+  }
+
+  .recipe-meta {
+    gap: 28px;
+  }
+
+  .recipe-content {
+    grid-template-columns: 1fr 1.1fr;
+    gap: 40px;
+  }
+
+  .ingredient-list li {
+    margin-bottom: 12px;
+  }
+
+  .ingredient-list .dots {
+    margin: 0 6px;
+  }
+
+  .instruction-list li {
+    padding-left: 48px;
+    margin-bottom: 26px;
+  }
+
+  .instruction-list li::before {
+    width: 28px;
+    height: 28px;
+    font-size: 0.95rem;
+  }
+
+  .action-icons {
+    justify-content: flex-end;
+  }
+  .ingredient-list .amount {
+    margin-left: 0;
+  }
+  .ingredient-list .name {
+    max-width: 11rem;
+  }
+}
